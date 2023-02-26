@@ -1,8 +1,6 @@
 # 1970
 
-<img src="https://user-images.githubusercontent.com/62387770/221420850-dfea87ef-c6d0-49f9-8821-fe52eb59d659.PNG" width ="500" height ="500">
-
-<img src="https://user-images.githubusercontent.com/62387770/221421038-fc5bcc04-520d-46e6-9a87-5e53d786c241.PNG" width ="500" height ="500">
+<img src="https://user-images.githubusercontent.com/62387770/221420850-dfea87ef-c6d0-49f9-8821-fe52eb59d659.PNG" width ="600" height ="600"> <img src="https://user-images.githubusercontent.com/62387770/221421038-fc5bcc04-520d-46e6-9a87-5e53d786c241.PNG" width ="600" height ="600">
 
 <img src="https://user-images.githubusercontent.com/62387770/221421091-6d578255-dbdc-44f9-828e-54e31d948a52.PNG" width ="600" height ="600">
 
