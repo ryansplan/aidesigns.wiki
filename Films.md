@@ -1,5 +1,7 @@
 # The Romantic Getaway
 
+"The Romantic Getaway" - a short horror film about lonely people looking for love on the sea, but they find something else.
+
 ![1](https://user-images.githubusercontent.com/62387770/221430704-1cab5d87-3bf0-4481-bb02-c1723efd425a.PNG)
 ![2](https://user-images.githubusercontent.com/62387770/221430705-6d1f2ae7-aadf-4326-b211-822585010d0e.PNG)
 ![3](https://user-images.githubusercontent.com/62387770/221430707-1a8d5990-aa40-4b78-adec-af6b95362555.PNG)
@@ -32,6 +34,7 @@
 ![31](https://user-images.githubusercontent.com/62387770/221430701-6867e24b-c7a7-4aec-9cc4-d0f2d6de329f.PNG)
 
 # The Puppet Master 
+My first, full-length AI short film made entirely through prompts. The film was guided by prompts. ChatGPT helped fill in plot holes. Logline: A scheming puppet master lures people to his puppet theatre and turns them into puppets with magic, but kids not affected by the magic stop him
 
 ![1](https://user-images.githubusercontent.com/62387770/221432995-e7ead237-6802-4f28-86db-19114cd71974.PNG)
 ![2](https://user-images.githubusercontent.com/62387770/221432996-6d760897-b412-45e2-97b2-4b28970fbc14.PNG)
