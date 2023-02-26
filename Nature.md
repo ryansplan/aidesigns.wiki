@@ -36,6 +36,24 @@
 
 <img src="https://user-images.githubusercontent.com/62387770/221426871-c91b70a0-4f47-4b7a-8479-05a91d842b9f.PNG" width ="600" height ="600"> 
 
+# Flowers
 
+<img src="https://user-images.githubusercontent.com/62387770/221427090-42530a4f-6b96-4d5c-bda9-c2605bc03e87.PNG" width ="600" height ="600"> 
+
+<img src="https://user-images.githubusercontent.com/62387770/221427092-cf167eed-af89-4bec-9d0e-27df0742b434.PNG" width ="600" height ="600"> 
+
+<img src="https://user-images.githubusercontent.com/62387770/221427093-8f8b1a02-8d8e-4e1f-b999-d0251f869076.PNG" width ="600" height ="600"> 
+
+<img src="https://user-images.githubusercontent.com/62387770/221427094-989cdf46-600b-4d99-9bb1-3c1ba053afaa.PNG" width ="600" height ="600"> 
+
+# Lightning Bugs
+
+<img src="https://user-images.githubusercontent.com/62387770/221427338-f98625b0-3b73-4db6-bb71-6c118a0a6a5a.PNG" width ="600" height ="600"> 
+
+<img src="https://user-images.githubusercontent.com/62387770/221427343-ae2f5444-ddd9-4285-82cf-f590ea782f53.PNG" width ="600" height ="600"> 
+
+<img src="https://user-images.githubusercontent.com/62387770/221427346-29980708-6268-4f83-b65c-8fbe00c73188.PNG" width ="600" height ="600"> 
+
+<img src="https://user-images.githubusercontent.com/62387770/221427339-4281e4ee-5772-4fcf-8226-8ba92018c4be.PNG" width ="600" height ="600"> 
 
 
