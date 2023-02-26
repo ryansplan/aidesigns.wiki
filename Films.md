@@ -1,6 +1,5 @@
 # The Romantic Getaway
 
-
 ![1](https://user-images.githubusercontent.com/62387770/221430704-1cab5d87-3bf0-4481-bb02-c1723efd425a.PNG)
 ![2](https://user-images.githubusercontent.com/62387770/221430705-6d1f2ae7-aadf-4326-b211-822585010d0e.PNG)
 ![3](https://user-images.githubusercontent.com/62387770/221430707-1a8d5990-aa40-4b78-adec-af6b95362555.PNG)
@@ -31,3 +30,34 @@
 ![29](https://user-images.githubusercontent.com/62387770/221430745-a778c70b-e6f2-4194-9f30-9a82db20007c.PNG)
 ![30](https://user-images.githubusercontent.com/62387770/221430747-48544ed9-dc92-44a5-a56c-2afab7fc024b.PNG)
 ![31](https://user-images.githubusercontent.com/62387770/221430701-6867e24b-c7a7-4aec-9cc4-d0f2d6de329f.PNG)
+
+# The Puppet Master 
+
+![1](https://user-images.githubusercontent.com/62387770/221432995-e7ead237-6802-4f28-86db-19114cd71974.PNG)
+![2](https://user-images.githubusercontent.com/62387770/221432996-6d760897-b412-45e2-97b2-4b28970fbc14.PNG)
+![3](https://user-images.githubusercontent.com/62387770/221432998-cb035ab3-a17a-4bac-b974-2cdb0b7671c7.PNG)
+![4](https://user-images.githubusercontent.com/62387770/221433000-7c9f38b7-60a6-492d-bc7e-5c373bdc352e.PNG)
+![5](https://user-images.githubusercontent.com/62387770/221433001-50e8180b-fe4b-4890-ac5d-92e92a94b2b9.PNG)
+![6](https://user-images.githubusercontent.com/62387770/221433004-3b70e8f7-3894-45bd-9031-90cf7f58a170.PNG)
+![7](https://user-images.githubusercontent.com/62387770/221433011-6a303294-9a44-40e8-a7e7-2b5fccc293bb.PNG)
+![8](https://user-images.githubusercontent.com/62387770/221433013-5cd81641-9b66-4b49-b93c-13d5fa1dddbb.PNG)
+![9](https://user-images.githubusercontent.com/62387770/221433014-7b24575c-4d0b-44ec-bb46-904e4a29638c.PNG)
+![11](https://user-images.githubusercontent.com/62387770/221433016-87ea73bc-9e81-4bfc-a303-34bcfe5dc6b4.PNG)
+![12](https://user-images.githubusercontent.com/62387770/221433017-104e7d6e-a80a-40e8-be47-17123ece1aaf.PNG)
+![13](https://user-images.githubusercontent.com/62387770/221433018-27e14603-1e0d-4349-8d11-b2011eedc7da.PNG)
+![14](https://user-images.githubusercontent.com/62387770/221433019-8ffd0fa5-cf87-406c-ba1b-c461a7fc0fab.PNG)
+![15](https://user-images.githubusercontent.com/62387770/221433020-c632ab5b-231d-4835-97f7-a3d38951d963.PNG)
+![16](https://user-images.githubusercontent.com/62387770/221433021-401cb819-9bde-4548-99d5-e731e5275a3b.PNG)
+![17](https://user-images.githubusercontent.com/62387770/221433022-9f765efc-f9bd-4f0d-9f76-8189898d6f55.PNG)
+![18](https://user-images.githubusercontent.com/62387770/221433023-67c86e8c-175d-4e67-b1a5-c564c48146da.PNG)
+![19](https://user-images.githubusercontent.com/62387770/221433024-4b1b31d7-e4c8-48fe-93d9-756239b9ebc3.PNG)
+![21](https://user-images.githubusercontent.com/62387770/221432979-0293d56a-f1e6-476f-bca9-8d9013bf11a4.PNG)
+![22](https://user-images.githubusercontent.com/62387770/221432982-2cbb7269-5919-4f47-b92e-c4c0a4d2bdab.PNG)
+![23](https://user-images.githubusercontent.com/62387770/221432984-36c6dd7b-a688-44ec-9bfa-1769da9f62b5.PNG)
+![24](https://user-images.githubusercontent.com/62387770/221432985-a8a09594-8177-4c31-99d0-e66a579ca9aa.PNG)
+![25](https://user-images.githubusercontent.com/62387770/221432988-de82058c-6908-4569-bad8-99ba27dd8920.PNG)
+![26](https://user-images.githubusercontent.com/62387770/221432990-03c69133-ee9f-489f-a3d7-44b29daf8848.PNG)
+![27](https://user-images.githubusercontent.com/62387770/221432992-096eb028-f386-41bb-907b-48668285a5b7.PNG)
+![28](https://user-images.githubusercontent.com/62387770/221432994-4b58248d-ced5-4962-98b6-169f951df4bf.PNG)
+
+
