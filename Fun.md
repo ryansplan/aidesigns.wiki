@@ -45,5 +45,23 @@
 
 <img src="https://user-images.githubusercontent.com/62387770/221428545-097ac2b8-6423-4254-bb23-e8e479c0763c.PNG" width ="600" height ="600"> 
 
+# Weird 
+## Blue Man 
 
+<img src="https://user-images.githubusercontent.com/62387770/221428726-f519548b-3c99-4fe8-b091-87fc13c4296a.PNG" width ="600" height ="600"> 
 
+<img src="https://user-images.githubusercontent.com/62387770/221428728-a2369b76-cd04-44a3-a13c-20b339960e7b.PNG" width ="600" height ="600"> 
+
+<img src="https://user-images.githubusercontent.com/62387770/221428729-c21c01c1-0c25-4f58-aea1-3465ec1ea60c.PNG" width ="600" height ="600"> 
+
+<img src="https://user-images.githubusercontent.com/62387770/221428732-0513433c-065a-4451-935c-ad5b722447a6.PNG" width ="600" height ="600"> 
+
+## Clowns and Cats 
+
+<img src="https://user-images.githubusercontent.com/62387770/221428942-3fe6dccb-54e5-488b-8fdf-326de612a1b1.PNG" width ="600" height ="600"> 
+
+<img src="https://user-images.githubusercontent.com/62387770/221428945-a1265aa2-59da-43eb-bea9-16c6a972035f.PNG" width ="600" height ="600"> 
+
+<img src="https://user-images.githubusercontent.com/62387770/221428949-28e3abfb-4421-47e7-8ef1-726626cd4b81.PNG" width ="600" height ="600"> 
+
+<img src="https://user-images.githubusercontent.com/62387770/221428951-4fe67f32-6385-44e7-b575-6d07594c49a5.PNG" width ="600" height ="600"> 
