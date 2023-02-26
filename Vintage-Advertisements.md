@@ -19,7 +19,7 @@
 
 <img src="https://user-images.githubusercontent.com/62387770/221425769-43a0b879-3849-44e6-83f8-d2035464bb24.PNG" width ="600" height ="600"> 
 
-#Cellphones 
+# Cellphones 
 
 <img src="https://user-images.githubusercontent.com/62387770/221425935-e6bc6b19-3082-4544-aca6-2bf8dc77de6e.PNG" width ="600" height ="600"> 
 
@@ -30,7 +30,7 @@
 <img src="https://user-images.githubusercontent.com/62387770/221425947-15da21e9-2b3e-47a0-baf6-ff4fe54869bf.PNG" width ="600" height ="600"> 
 
 
-#Flying Car 
+# Flying Car 
 
 <img src="https://user-images.githubusercontent.com/62387770/221426201-a89322ae-bb98-419d-945d-d5dd325660bb.PNG" width ="600" height ="600"> 
 
