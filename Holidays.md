@@ -1,10 +1,52 @@
 # Valentine's 
 ## Chocolate
 
-![chocolate_1](https://user-images.githubusercontent.com/62387770/221429351-42a355c2-a801-40fc-9b08-bf55fe5a4438.PNG)
-![chocolate_2](https://user-images.githubusercontent.com/62387770/221429352-33c17650-8e51-4786-a999-3aa89e39354b.PNG)
-![chocolate_3](https://user-images.githubusercontent.com/62387770/221429353-ee4540ad-952a-449e-9393-ad1bb83db157.PNG)
-![chocolate_4](https://user-images.githubusercontent.com/62387770/221429354-210a8dcc-caa4-4e7f-addc-99d753fbe95e.PNG)
+<img src="https://user-images.githubusercontent.com/62387770/221429351-42a355c2-a801-40fc-9b08-bf55fe5a4438.PNG" width ="600" height ="600"> 
+
+<img src="https://user-images.githubusercontent.com/62387770/221429352-33c17650-8e51-4786-a999-3aa89e39354b.PNG" width ="600" height ="600"> 
+
+<img src="https://user-images.githubusercontent.com/62387770/221429353-ee4540ad-952a-449e-9393-ad1bb83db157.PNG" width ="600" height ="600"> 
+
+<img src="https://user-images.githubusercontent.com/62387770/221429354-210a8dcc-caa4-4e7f-addc-99d753fbe95e.PNG" width ="600" height ="600"> 
 
 
 ## Cupid 
+
+<img src="https://user-images.githubusercontent.com/62387770/221429457-e088ba04-dbe2-4a2b-9c08-8c8755fb896e.PNG" width ="600" height ="600"> 
+
+<img src="https://user-images.githubusercontent.com/62387770/221429458-03976fd3-33fc-48a5-85df-a3b54f686fee.PNG" width ="600" height ="600"> 
+
+<img src="https://user-images.githubusercontent.com/62387770/221429462-214a1ac5-1082-4af6-a6af-7f0bf6c58cf2.PNG" width ="600" height ="600"> 
+
+<img src="https://user-images.githubusercontent.com/62387770/221429465-276c9ffc-d068-400d-bfaf-49c9610ff057.PNG" width ="600" height ="600"> 
+
+## Roses 
+
+<img src="https://user-images.githubusercontent.com/62387770/221429558-53c9ab5b-6736-4513-bd8b-3f08bd77ace3.PNG" width ="600" height ="600"> 
+
+<img src="https://user-images.githubusercontent.com/62387770/221429559-712f67a0-22ed-4337-8b64-2e894410c488.PNG" width ="600" height ="600"> 
+
+<img src="https://user-images.githubusercontent.com/62387770/221429561-24a0879e-b6e8-4606-98cf-6e1fe6c06fd7.PNG" width ="600" height ="600"> 
+
+<img src="https://user-images.githubusercontent.com/62387770/221429564-6b409ede-4de2-45a7-9192-67e6436d881b.PNG" width ="600" height ="600"> 
+
+## Skeleton Cupids 
+
+<img src="https://user-images.githubusercontent.com/62387770/221429693-b667cc60-7335-4677-b93c-4ff4e1f114d7.PNG" width ="600" height ="600"> 
+
+<img src="https://user-images.githubusercontent.com/62387770/221429695-d2006d89-5ee3-4254-8fb4-3af9b9a192aa.PNG" width ="600" height ="600"> 
+
+<img src="https://user-images.githubusercontent.com/62387770/221429696-35fb0d3f-4676-438c-93f5-fe4f595e143b.PNG" width ="600" height ="600"> 
+
+<img src="https://user-images.githubusercontent.com/62387770/221429698-b86462a3-b891-43c4-b9c8-15f6607c27fd.PNG" width ="600" height ="600"> 
+
+## Sweethearts  
+
+<img src="https://user-images.githubusercontent.com/62387770/221429881-f306d531-bb49-4243-89c5-e4d60a8788e1.PNG" width ="600" height ="600"> 
+
+<img src="https://user-images.githubusercontent.com/62387770/221429886-d6aa2805-7195-4a70-b0b2-12a95d382064.PNG" width ="600" height ="600"> 
+
+<img src="https://user-images.githubusercontent.com/62387770/221429887-3470ec08-b859-4904-8ab4-484f8425f01d.PNG" width ="600" height ="600"> 
+
+<img src="https://user-images.githubusercontent.com/62387770/221429889-3874bae9-2479-4f34-82ac-b7742f311b73.PNG" width ="600" height ="600"> 
+
