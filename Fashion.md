@@ -35,15 +35,17 @@
 
 # Male 
 
-<img src="https://user-images.githubusercontent.com/62387770/221451123-3a72df13-be68-43f6-93b1-66c396dc1f11.PNG" width ="600" height ="600">
+<img src="https://user-images.githubusercontent.com/62387770/221451130-ab514107-1b6f-457d-8006-c945d48c73b7.PNG" width ="600" height ="600">
 
 <img src="https://user-images.githubusercontent.com/62387770/221451125-36d77656-aefe-4cba-94f9-3440e85abf4f.PNG" width ="600" height ="600">
 
 <img src="https://user-images.githubusercontent.com/62387770/221451129-00df281e-518a-4dde-b2b5-d3be1357db4f.PNG" width ="600" height ="600">
 
-<img src="https://user-images.githubusercontent.com/62387770/221422374-d05d07d3-0a89-46dc-a32b-6f94f138433f.PNG" width ="600" height ="600">
+<img src="https://user-images.githubusercontent.com/62387770/221451505-040879a2-314e-45cc-8f39-6717d294f421.PNG" width ="600" height ="600">
 
-<img src="https://user-images.githubusercontent.com/62387770/221451130-ab514107-1b6f-457d-8006-c945d48c73b7.PNG" width ="600" height ="600">
+<img src="https://user-images.githubusercontent.com/62387770/221451123-3a72df13-be68-43f6-93b1-66c396dc1f11.PNG" width ="600" height ="600">
+
+
 
 # Rainbow 
 
