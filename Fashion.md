@@ -2,9 +2,18 @@
 
 <img src="https://github.com/ryansplan/aidesigns/assets/62387770/4d0a8174-649b-4d96-8496-ffb8c86f733a" width ="596" height ="944"> 
 
+# AI Fashion Week: Season 1 
+
+<img src="https://github.com/ryansplan/aidesigns/assets/62387770/88c3ff1c-c30f-45b6-90e0-e33d8bc85d48" width ="596" height ="944"> 
+
+<img src="https://github.com/ryansplan/aidesigns/assets/62387770/25b0e757-4edb-4ecb-9ce8-e95b7c8aa457" width ="596" height ="944"> 
+
+<img src="https://github.com/ryansplan/aidesigns/assets/62387770/b30bb02d-be14-4f43-bdae-98a1e698e493" width ="596" height ="944"> 
+
+<img src="https://github.com/ryansplan/aidesigns/assets/62387770/87846398-625c-4edf-8c7e-e0fd4873b799" width ="596" height ="944"> 
+
 
 # 1970
-
 
 <img src="https://user-images.githubusercontent.com/62387770/221420850-dfea87ef-c6d0-49f9-8821-fe52eb59d659.PNG" width ="600" height ="600"> 
 
