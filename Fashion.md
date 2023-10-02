@@ -1,9 +1,10 @@
 # Autumn in Paris 
 
-
+<img src="https://github.com/ryansplan/aidesigns/assets/62387770/4d0a8174-649b-4d96-8496-ffb8c86f733a" width ="596" height ="944"> 
 
 
 # 1970
+
 
 <img src="https://user-images.githubusercontent.com/62387770/221420850-dfea87ef-c6d0-49f9-8821-fe52eb59d659.PNG" width ="600" height ="600"> 
 
