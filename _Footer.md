@@ -1,5 +1,7 @@
 # AI Designs (Just to name a few)
 
+## [Comic Books](https://github.com/ryansplan/aidesigns/wiki/Comic-Books)
+
 ## [Fashion](https://github.com/ryansplan/aidesigns/wiki/Fashion)
 
 ## [Films](https://github.com/ryansplan/aidesigns/wiki/Films)
