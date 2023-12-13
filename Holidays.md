@@ -1,5 +1,12 @@
 # Christmas 
 
+## The Little Drummer Boy 
+
+<img src="https://github.com/ryansplan/aidesigns/assets/62387770/70cc3ead-d0a5-4d72-97a7-ef3d93ae0b81" width ="600" height ="600"> 
+
+
+## Model in different poses with consistency
+
 <img src="https://github.com/ryansplan/aidesigns/assets/62387770/7785b6f4-2145-48d0-9556-8249fc964d10" width ="400" height ="600"> 
 
 <img src="https://github.com/ryansplan/aidesigns/assets/62387770/e09315e0-695b-49c0-a609-29a9300c9c88" width ="400" height ="600"> 
