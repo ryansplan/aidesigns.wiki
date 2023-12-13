@@ -58,8 +58,11 @@
 
 
 # Male 
-
 <img src="https://github.com/ryansplan/aidesigns/assets/62387770/ff72f544-848d-4793-be1a-f8f859c905d0" width ="400" height ="600">
+
+<img src="https://github.com/ryansplan/aidesigns/assets/62387770/865926f4-aacd-4605-962a-be61cdfb0d2f " width ="400" height ="600">
+
+<img src="https://github.com/ryansplan/aidesigns/assets/62387770/05e67f02-79c6-40dd-955c-c8ea45177f07 " width ="400" height ="600">
 
 <img src="https://user-images.githubusercontent.com/62387770/221451130-ab514107-1b6f-457d-8006-c945d48c73b7.PNG" width ="600" height ="600">
 
