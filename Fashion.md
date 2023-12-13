@@ -1,3 +1,12 @@
+# Consistency/Different Poses 
+
+<img src="https://github.com/ryansplan/aidesigns/assets/62387770/3d1a6176-4c2f-4315-963a-a9eeefd86412" width ="400" height ="600"> 
+
+<img src="https://github.com/ryansplan/aidesigns/assets/62387770/8222489d-121b-46a4-85ad-8a511e25a4c1" width ="400" height ="600">
+
+<img src="https://github.com/ryansplan/aidesigns/assets/62387770/ccca4e14-7912-472b-9152-4cf7a2e29121" width ="400" height ="600">
+
+
 # Autumn in Paris 
 
 <img src="https://github.com/ryansplan/aidesigns/assets/62387770/4d0a8174-649b-4d96-8496-ffb8c86f733a" width ="596" height ="944"> 
