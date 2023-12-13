@@ -1,3 +1,14 @@
+# Christmas 
+
+<img src="https://github.com/ryansplan/aidesigns/assets/62387770/7785b6f4-2145-48d0-9556-8249fc964d10" width ="400" height ="600"> 
+
+<img src="https://github.com/ryansplan/aidesigns/assets/62387770/e09315e0-695b-49c0-a609-29a9300c9c88" width ="400" height ="600"> 
+
+<img src="https://github.com/ryansplan/aidesigns/assets/62387770/3fb55263-9511-4928-a19c-10da0774c1e6" width ="400" height ="600"> 
+
+<img src="https://github.com/ryansplan/aidesigns/assets/62387770/45dbe933-3d42-474f-a838-fe3a51dadfe6" width ="400" height ="600"> 
+
+
 # Halloween
 
 <img src="https://github.com/ryansplan/aidesigns/assets/62387770/fe9f4d7f-8746-4323-b18c-a8fdc6da5b13" width ="600" height ="600"> 
