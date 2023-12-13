@@ -59,6 +59,8 @@
 
 # Male 
 
+<img src="https://github.com/ryansplan/aidesigns/assets/62387770/ff72f544-848d-4793-be1a-f8f859c905d0" width ="400" height ="600">
+
 <img src="https://user-images.githubusercontent.com/62387770/221451130-ab514107-1b6f-457d-8006-c945d48c73b7.PNG" width ="600" height ="600">
 
 <img src="https://user-images.githubusercontent.com/62387770/221451125-36d77656-aefe-4cba-94f9-3440e85abf4f.PNG" width ="600" height ="600">
