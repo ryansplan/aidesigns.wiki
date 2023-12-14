@@ -1,7 +1,11 @@
 # The Wizard of Oz 
 
 <img src="https://github.com/ryansplan/aidesigns/assets/62387770/fb2e8704-9b05-43f0-a7f0-f80d425150b4" width ="400" height ="600"> 
+
+<img src="https://github.com/ryansplan/aidesigns/assets/62387770/e3ae3c98-082e-4c07-b14a-e671bedacdc2 " width ="400" height ="600"> 
  
+
+
 
 # Audrey Hepburn 
 
