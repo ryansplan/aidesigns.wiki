@@ -3,6 +3,9 @@
 ## Snowman (Frosty) 
 <img src="https://github.com/ryansplan/aidesigns/assets/62387770/04573af1-b480-4c3d-a64e-2171936fba9b   " width ="600" height ="600"> 
 
+<img src="https://github.com/ryansplan/aidesigns/assets/62387770/9dd0febc-d538-40d6-b5e5-58fd3a01ee8e   " width ="600" height ="600"> 
+
+
 ## The Little Drummer Boy 
 
 <img src="https://github.com/ryansplan/aidesigns/assets/62387770/70cc3ead-d0a5-4d72-97a7-ef3d93ae0b81" width ="600" height ="600"> 
@@ -26,8 +29,15 @@
 
 <img src="https://github.com/ryansplan/aidesigns/assets/62387770/45dbe933-3d42-474f-a838-fe3a51dadfe6" width ="400" height ="600"> 
 
+# Thanksgiving  
+## Spooky Macy's Thanksgiving Day Parade
+
+<img src="https://github.com/ryansplan/aidesigns/assets/62387770/eda50883-2da0-4303-ba49-4e44d73eb427 " width ="600" height ="600"> 
+
 
 # Halloween
+
+<img src="https://github.com/ryansplan/aidesigns/assets/62387770/9905ba90-e179-49a3-bdd0-fbe30dac30ec  " width ="600" height ="600"> 
 
 <img src="https://github.com/ryansplan/aidesigns/assets/62387770/fe9f4d7f-8746-4323-b18c-a8fdc6da5b13" width ="600" height ="600"> 
 
