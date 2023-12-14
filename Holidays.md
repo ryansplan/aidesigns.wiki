@@ -49,6 +49,8 @@
 
 <img src="https://github.com/ryansplan/aidesigns/assets/62387770/1c2d9292-7f5f-412c-a7e3-4c4a57e3aec4  " width ="600" height ="600"> 
 
+<img src="https://github.com/ryansplan/aidesigns/assets/62387770/e304fc0c-030c-494a-8111-8f0ce7e949cf  " width ="600" height ="600"> 
+
 <img src="https://github.com/ryansplan/aidesigns/assets/62387770/9905ba90-e179-49a3-bdd0-fbe30dac30ec  " width ="600" height ="600"> 
 
 <img src="https://github.com/ryansplan/aidesigns/assets/62387770/fe9f4d7f-8746-4323-b18c-a8fdc6da5b13" width ="600" height ="600"> 
