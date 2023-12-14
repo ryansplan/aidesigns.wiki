@@ -4,6 +4,13 @@
 
 <img src="https://github.com/ryansplan/aidesigns/assets/62387770/70cc3ead-d0a5-4d72-97a7-ef3d93ae0b81" width ="600" height ="600"> 
 
+## Spooky
+
+<img src="https://github.com/ryansplan/aidesigns/assets/62387770/51ed35d8-b5ec-4cdb-ac9f-582ecea55e86 " width ="600" height ="600"> 
+
+<img src="  " width ="600" height ="600"> 
+
+
 
 ## Model in different poses with consistency
 
