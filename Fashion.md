@@ -64,6 +64,12 @@
 
 <img src="https://github.com/ryansplan/aidesigns/assets/62387770/05e67f02-79c6-40dd-955c-c8ea45177f07 " width ="400" height ="600">
 
+<img src="https://github.com/ryansplan/aidesigns/assets/62387770/94cc19fd-e746-4400-8642-c4962f183077 " width ="400" height ="600">
+
+<img src="https://github.com/ryansplan/aidesigns/assets/62387770/875f3ba8-2e96-4a5b-8890-e0e160df4b3c " width ="400" height ="600">
+
+<img src="https://github.com/ryansplan/aidesigns/assets/62387770/be01eacf-5c70-40c6-9be7-32081cae1aa3 " width ="400" height ="600">
+
 <img src="https://user-images.githubusercontent.com/62387770/221451130-ab514107-1b6f-457d-8006-c945d48c73b7.PNG" width ="600" height ="600">
 
 <img src="https://user-images.githubusercontent.com/62387770/221451125-36d77656-aefe-4cba-94f9-3440e85abf4f.PNG" width ="600" height ="600">
