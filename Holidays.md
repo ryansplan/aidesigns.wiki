@@ -1,15 +1,19 @@
 # Christmas 
 
+## Snowman (Frosty) 
+<img src="https://github.com/ryansplan/aidesigns/assets/62387770/04573af1-b480-4c3d-a64e-2171936fba9b   " width ="600" height ="600"> 
+
 ## The Little Drummer Boy 
 
 <img src="https://github.com/ryansplan/aidesigns/assets/62387770/70cc3ead-d0a5-4d72-97a7-ef3d93ae0b81" width ="600" height ="600"> 
 
 ## Spooky
-
 <img src="https://github.com/ryansplan/aidesigns/assets/62387770/51ed35d8-b5ec-4cdb-ac9f-582ecea55e86 " width ="600" height ="600"> 
 
-<img src="  " width ="600" height ="600"> 
+<img src="https://github.com/ryansplan/aidesigns/assets/62387770/9f42fc44-92c0-4312-83ed-25883024e9f4  " width ="600" height ="600"> 
 
+## Space 
+<img src="https://github.com/ryansplan/aidesigns/assets/62387770/6600d3d8-acb7-40b2-adda-824590a5a087  " width ="600" height ="600"> 
 
 
 ## Model in different poses with consistency
