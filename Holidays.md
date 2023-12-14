@@ -11,6 +11,13 @@
 <img src="https://github.com/ryansplan/aidesigns/assets/62387770/70cc3ead-d0a5-4d72-97a7-ef3d93ae0b81" width ="600" height ="600"> 
 
 ## Spooky
+
+<img src="https://github.com/ryansplan/aidesigns/assets/62387770/692e5bf3-e873-42fc-8a06-a2c088d09357  " width ="400" height ="600"> 
+
+<img src="https://github.com/ryansplan/aidesigns/assets/62387770/cac46b88-22bb-446d-a0e0-6f7df1bb7334  " width ="600" height ="600"> 
+
+<img src="https://github.com/ryansplan/aidesigns/assets/62387770/698a617f-6225-41f8-8b38-06bc03368ce8  " width ="600" height ="600"> 
+
 <img src="https://github.com/ryansplan/aidesigns/assets/62387770/51ed35d8-b5ec-4cdb-ac9f-582ecea55e86 " width ="600" height ="600"> 
 
 <img src="https://github.com/ryansplan/aidesigns/assets/62387770/9f42fc44-92c0-4312-83ed-25883024e9f4  " width ="600" height ="600"> 
