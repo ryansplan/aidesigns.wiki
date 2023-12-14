@@ -13,6 +13,9 @@
 <img src="https://user-images.githubusercontent.com/62387770/221430138-3cd9be76-ad8b-4b44-b868-cb9542105ec1.PNG" width ="600" height ="600"> 
 
 ## Joker 
+<img src="https://github.com/ryansplan/aidesigns/assets/62387770/35238571-93a4-4484-8a4e-b2397464f936 " width ="400" height ="600"> 
+
+<img src="https://github.com/ryansplan/aidesigns/assets/62387770/a2ca3e69-8be7-493e-95b5-dc436a149859 " width ="400" height ="600"> 
 
 <img src="https://user-images.githubusercontent.com/62387770/221430242-8b812c4e-f9a5-40c2-ae81-91c16b6e3946.PNG" width ="600" height ="600"> 
 
