@@ -17,6 +17,8 @@
 
 <img src="https://github.com/ryansplan/aidesigns/assets/62387770/a2ca3e69-8be7-493e-95b5-dc436a149859 " width ="400" height ="600"> 
 
+<img src="https://github.com/ryansplan/aidesigns/assets/62387770/eea3779a-d5cd-4443-b09e-44665824560d " width ="400" height ="600"> 
+
 <img src="https://user-images.githubusercontent.com/62387770/221430242-8b812c4e-f9a5-40c2-ae81-91c16b6e3946.PNG" width ="600" height ="600"> 
 
 <img src="https://user-images.githubusercontent.com/62387770/221430244-3930f06f-6fe2-43d6-be77-8258803e2dac.PNG" width ="600" height ="600"> 
