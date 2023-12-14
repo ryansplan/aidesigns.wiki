@@ -43,6 +43,11 @@
 
 
 # Halloween
+![2 (18)](https://github.com/ryansplan/aidesigns/assets/62387770/94af53e7-6922-472d-8021-a8040478719a)
+
+<img src="https://github.com/ryansplan/aidesigns/assets/62387770/ccb0eecd-a413-4111-b4a8-a7039ed2c340  " width ="600" height ="600"> 
+
+<img src="https://github.com/ryansplan/aidesigns/assets/62387770/1c2d9292-7f5f-412c-a7e3-4c4a57e3aec4  " width ="600" height ="600"> 
 
 <img src="https://github.com/ryansplan/aidesigns/assets/62387770/9905ba90-e179-49a3-bdd0-fbe30dac30ec  " width ="600" height ="600"> 
 
